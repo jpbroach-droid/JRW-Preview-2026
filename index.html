@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jaclynn Renée Wines — Platform Demo</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Jost',sans-serif;background:#141d33;color:#EAE5D7;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+.wrap{max-width:640px;width:100%;text-align:center}
+h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(30px,5vw,44px);margin-bottom:8px}
+.sub{font-size:14px;letter-spacing:.18em;text-transform:uppercase;color:#E08A2E;margin-bottom:8px}
+.note{font-size:14px;opacity:.65;margin-bottom:38px}
+.cards{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+a.card{display:block;background:#1B2545;border:1px solid #E08A2E44;border-radius:4px;padding:34px 24px;text-decoration:none;color:#EAE5D7;transition:.2s}
+a.card:hover{transform:translateY(-4px);border-color:#E08A2E}
+a.card .ic{font-size:34px;margin-bottom:12px;display:block}
+a.card b{font-family:'Cormorant Garamond',serif;font-size:23px;font-weight:500;display:block;margin-bottom:6px}
+a.card span{font-size:13.5px;opacity:.7;line-height:1.5;display:block}
+.foot{margin-top:36px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.5}
+@media(max-width:560px){.cards{grid-template-columns:1fr}}
+</style></head><body>
+<div class="wrap">
+  <div class="sub">Prepared exclusively for</div>
+  <h1>Jaclynn Renée Wines</h1>
+  <p class="note">A fully interactive preview built on your brand — click anything. Tip: at the Register, look up member "Sarah" and watch club pricing apply itself.</p>
+  <div class="cards">
+    <a class="card" href="website.html"><span class="ic">🌐</span><b>Brand Website</b><span>Your public site — wines, club, events, and the new availability-first booking flow.</span></a>
+    <a class="card" href="backoffice.html"><span class="ic">🗝</span><b>Back Office &amp; POS</b><span>The platform your team runs — register, club billing, scheduler, reports.</span></a>
+  </div>
+  <div class="foot">Interactive demo · Test mode — no live charges · The Wine Collective</div>
+</div>
+</body></html>
